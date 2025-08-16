@@ -1,0 +1,82 @@
+body {
+  font-family: 'Cairo', sans-serif;
+  background: linear-gradient(to right, #ffe4e1, #ffb6c1);
+  color: #333;
+  padding: 40px;
+  margin: 0;
+}
+
+.container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px #f9c;
+  max-width: 500px;
+  margin: auto;
+  text-align: center;
+  display: block;
+}
+
+.hidden {
+  display: none;
+}
+
+h1 {
+  color: #d63384;
+  margin-bottom: 20px;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #ff69b4;
+  font-size: 16px;
+}
+
+button, .btn {
+  padding: 10px 20px;
+  background: #ff69b4;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+button:hover, .btn:hover {
+  background: #ff1493;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  text-align: right;
+}
+
+li {
+  background: #fff0f5;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+li.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+li input[type="checkbox"] {
+  margin-left: 10px;
+}

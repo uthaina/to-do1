@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>To-Do </title>
+    <link rel="stylesheet" href="to do.css" />
+</head>
+
+<body class="todo-page">
+
+    <!-- -->
+    <div id="welcomeSection" class="container">
+        <h1>Hi Buthaina</h1>
+        <p>Are You Read?</p>
+        <button class="btn" onclick="showTodoSection()">Start ToDo</button>
+    </div>
+
+    <!-- tasks page-->
+    <div id="todoSection" class="container hidden">
+        <h1>My Daily Tasks</h1>
+
+        <div class="input-area">
+            <input type="text" id="taskInput" placeholder="Write The Task.." />
+            <button onclick="addTask()">ADD</button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <button class="btn back" onclick="showWelcomeSection()">BACK</button>
+    </div>
+
+    <script src="to do.js"></script>
+</body>
+
+</html>
